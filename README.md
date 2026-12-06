@@ -470,3 +470,7 @@ of this software and associated documentation files...
 © 2024 ÇiftciAg. Tüm hakları saklıdır.
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
